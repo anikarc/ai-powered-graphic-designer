@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parent
 BASE='https://anikarc.github.io/ai-powered-graphic-designer/'
 OUT=ROOT/'docs'
 # Cloudflare Web Analytics (public site token, cookieless). Deployed docs/ pages only; the offline edition stays independent.
-ANALYTICS='<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "cd00a1edb157499cb45d24685504dafb"}\'></script><!-- End Cloudflare Web Analytics -->'
+ANALYTICS='<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "774802fe933344858b7b7d15fc6dacf3"}\'></script><!-- End Cloudflare Web Analytics -->'
 OUT.mkdir(exist_ok=True)
 def write(name,text):
  f=OUT/name
