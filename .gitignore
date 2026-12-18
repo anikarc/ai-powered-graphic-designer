@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+anik-learning-progress*.json
+AP-*.txt
+cha-time*.png
+cha-title*.png
