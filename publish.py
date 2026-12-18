@@ -8,6 +8,8 @@ from curriculum import CHAPTERS
 ROOT=Path(__file__).resolve().parent
 BASE='https://anikr311.github.io/ai-powered-graphic-designer/'
 OUT=ROOT/'docs'
+# Cloudflare Web Analytics (public site token, cookieless). Deployed docs/ pages only; the offline edition stays independent.
+ANALYTICS='<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "cd00a1edb157499cb45d24685504dafb"}\'></script><!-- End Cloudflare Web Analytics -->'
 OUT.mkdir(exist_ok=True)
 def write(name,text):
  f=OUT/name
@@ -45,7 +47,7 @@ for ix,name in enumerate(['index.html','portfolio-studio.html']):
  s=re.sub('<meta name="description"[^>]+>',lambda m:metadata(urls[ix],title,desc),s,count=1)
  s=s.replace('(isStudio?"Portfolio Studio":"AI-Powered Graphic Designer")+" | Anik Learning"',f'(isStudio?"{studio}":"{home}")')
  s=s.replace('</body>',"""<nav aria-label="Chapter reading guides" style="width:var(--page);margin:0 auto 2rem;border-top:1px solid var(--line);padding:1.6rem 0"><details><summary style="cursor:pointer;font-weight:700">AI Graphic Design বাংলা · 12টি chapter পড়ো</summary><ol>"""+''.join(f'<li><a href="{p}">{esc(t)}</a></li>' for p,t in zip(paths,titles))+'</ol><a href="'+('index.html' if ix else 'portfolio-studio.html')+'">'+('Learning Book' if ix else 'Portfolio Studio')+'</a></details></nav></body>')
- write(name,s)
+ write(name,s.replace('</body>',ANALYTICS+'</body>',1))
 write('read.css','''@font-face{font-family:Tiro;src:url(assets/fonts/TiroBangla.woff2)}@font-face{font-family:Fig;src:url(assets/fonts/Figtree.woff2);font-weight:300 900}@font-face{font-family:Noto;src:url(assets/fonts/NotoSerifBengali.woff2);font-weight:700}body{background:#fbfaf7;color:#141414;margin:auto;width:min(90%,780px);font:19px/1.72 Fig,Shurjo,Tiro,sans-serif;overflow-wrap:anywhere}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;font-size:16px}nav,article,header{border-bottom:1px solid #dedbd4}a{color:#ac161d;text-underline-offset:4px;font-weight:700}nav img{display:block;width:114px}header,article{padding:30px 0}header img{float:right;width:75px}h1,h2{font-family:Fig,Noto,serif;line-height:1.35;letter-spacing:-.025em}h1{font-size:clamp(34px,6vw,54px)}h2{font-size:27px;margin:0}small,b{font-weight:750;color:#a91d24}p{margin:12px 0}footer{padding-bottom:60px}''')
 for i,(p,t,ch) in enumerate(zip(paths,titles,CHAPTERS)):
  rows=ROWS[i*6:i*6+6]
@@ -57,7 +59,7 @@ for i,(p,t,ch) in enumerate(zip(paths,titles,CHAPTERS)):
  for j,(title,why,practice,output,check) in enumerate(rows,1):
   page+=f'<article><h2>{j:02} · {esc(title)}</h2><p>{esc(why)}</p><p><b>Try it</b> · {esc(practice)}</p><p><b>Your output</b> · {esc(output)}</p><p><b>Quick check</b> · {esc(check)}</p><a href="../#lesson-w{n:02}-d{j}">Practice task {j} →</a></article>'
  nextlink=f'<a href="{slugs[n]}.html">{esc(titles[n])} →</a>' if n<12 else '<a href="../portfolio-studio.html">Portfolio Studio →</a>'
- write(p,page+'</main><footer><a href="https://anikarc.com/">Anik Hasan</a>'+nextlink+'</footer></body></html>')
+ write(p,page+'</main><footer><a href="https://anikarc.com/">Anik Hasan</a>'+nextlink+'</footer>'+ANALYTICS+'</body></html>')
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in urls)+'</urlset>')
 for p in urls:
  s=(OUT/(p or 'index.html')).read_text(encoding='utf8')
