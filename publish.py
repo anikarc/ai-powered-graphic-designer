@@ -6,7 +6,7 @@ import sys, subprocess, json, shutil, re
 from beginner_lessons import ROWS
 from curriculum import CHAPTERS
 ROOT=Path(__file__).resolve().parent
-BASE='https://anikr311.github.io/ai-powered-graphic-designer/'
+BASE='https://anikarc.github.io/ai-powered-graphic-designer/'
 OUT=ROOT/'docs'
 # Cloudflare Web Analytics (public site token, cookieless). Deployed docs/ pages only; the offline edition stays independent.
 ANALYTICS='<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "cd00a1edb157499cb45d24685504dafb"}\'></script><!-- End Cloudflare Web Analytics -->'

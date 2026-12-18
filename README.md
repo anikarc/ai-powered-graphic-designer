@@ -4,7 +4,7 @@
 
 বাংলায় গ্রাফিক ডিজাইন শেখার free workbook। 12টি chapter-এ poster, typography, branding, AI-assisted design, B2B motion ও নিজের portfolio নিয়ে কাজ করো।
 
-[Learning Book খুলুন](https://anikr311.github.io/ai-powered-graphic-designer/) · [Portfolio Studio খুলুন](https://anikr311.github.io/ai-powered-graphic-designer/portfolio-studio.html)
+[Learning Book খুলুন](https://anikarc.github.io/ai-powered-graphic-designer/) · [Portfolio Studio খুলুন](https://anikarc.github.io/ai-powered-graphic-designer/portfolio-studio.html)
 
 **Anik Hasan · AI-First Brand & Motion Designer**  
 Learning Book ও Portfolio Studio · Version 5.0

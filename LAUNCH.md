@@ -2,11 +2,11 @@
 
 ## GitHub
 
-- Personal owner `anikr311`, public repository `ai-powered-graphic-designer`.
+- Personal owner `anikarc`, public repository `ai-powered-graphic-designer`.
 - About text: Learn AI graphic design in Bangla with 72 hands-on tasks, an interactive poster, B2B motion lessons and a portfolio brief generator by Anik Hasan.
 - Topics: `graphic-design`, `bangla`, `bengali`, `ai-design`, `portfolio`, `motion-design`, `typography`, `design-education`, `branding`.
 - Use `assets/share.png` for the GitHub social preview. Choose Pages from the main branch and the /docs folder. The offline copies in the root are independent.
-- Expected URL: https://anikr311.github.io/ai-powered-graphic-designer/
+- Expected URL: https://anikarc.github.io/ai-powered-graphic-designer/
 - Run `python3 publish.py` after edits. If the public address changes, update BASE in publish.py and the README first. Publish the rebuilt docs folder.
 
 ## Google
@@ -20,13 +20,13 @@ After launch, check the public home, Studio and 12 reading pages over HTTPS. Add
 বন্ধুকে চায়ের আড্ডার poster পাঠাবে। সে সময়টা বারবার ভুলে যায়। নাম আর সময়ের মধ্যে কোনটা বড় করে লিখবে? এই ছোট কাজ দিয়ে আজ শিখব visual hierarchy। একই poster-এর 2টি version বানিয়ে দেখব কোনটা ফোনে পড়া সহজ। শেষে AI-কে দিয়ে নিজের কাজ review করব।
 
 Free Learning Book  
-https://anikr311.github.io/ai-powered-graphic-designer/
+https://anikarc.github.io/ai-powered-graphic-designer/
 
 Practice lesson  
-https://anikr311.github.io/ai-powered-graphic-designer/learn/poster-design.html
+https://anikarc.github.io/ai-powered-graphic-designer/learn/poster-design.html
 
 Portfolio Studio  
-https://anikr311.github.io/ai-powered-graphic-designer/portfolio-studio.html
+https://anikarc.github.io/ai-powered-graphic-designer/portfolio-studio.html
 
 ### Recording outline
 
@@ -41,8 +41,8 @@ Pinned comment **তোমার বন্ধুকে কোন version পা�
 ### Next videos
 
 - Client ছাড়াই Graphic Design Portfolio | AI Brief থেকে Brand Identity  
-  https://anikr311.github.io/ai-powered-graphic-designer/portfolio-studio.html
+  https://anikarc.github.io/ai-powered-graphic-designer/portfolio-studio.html
 - Motion Design বাংলা | Static Poster থেকে 3 sec Animation  
-  https://anikr311.github.io/ai-powered-graphic-designer/learn/motion-design.html
+  https://anikarc.github.io/ai-powered-graphic-designer/learn/motion-design.html
 
 Confirm the links are live before publishing any description. Record accurate captions and add chapters based on the actual edit. Review YouTube Search terms and audience retention after release.
